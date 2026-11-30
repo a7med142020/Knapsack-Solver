@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knapsack Solver</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>KNAPSACK SOLVER</h1>
+        <p>Dynamic Programming Visualizer</p>
+    </header>
+
+    <main>
+        <section class="panel">
+            <h2>Problem Configuration</h2>
+
+            <label for="capacity">Bag Capacity</label>
+            <input type="number" id="capacity" min="0" value="10">
+
+            <h3>Items</h3>
+
+            <div id="items-container"></div>
+
+            <button id="add-item" type="button">+ Add Item</button>
+            <button id="solve-btn" type="button">Solve Problem</button>
+
+            <p id="message"></p>
+        </section>
+
+        <section id="results" class="panel hidden">
+            <h2>Optimal Solution</h2>
+
+            <div class="summary">
+                <div class="stat">
+                    <span>Maximum Value</span>
+                    <strong id="max-value">0</strong>
+                </div>
+
+                <div class="stat">
+                    <span>Total Weight</span>
+                    <strong id="total-weight">0</strong>
+                </div>
+            </div>
+
+            <h3>Selected Items</h3>
+            <div id="selected-items"></div>
+
+            <h3>Algorithm Performance</h3>
+            <div id="performance"></div>
+
+            <canvas id="performance-chart"></canvas>
+
+            <h3>Dynamic Programming Table</h3>
+            <div id="dp-table"></div>
+        </section>
+    </main>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
